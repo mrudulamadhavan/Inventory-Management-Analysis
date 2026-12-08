@@ -1,8 +1,8 @@
 # Inventory Management Dashboard (Power BI)
 
-> An interactive, single-page Power BI dashboard for tracking inventory, orders and supply chain performance across regions and product categories.
+**An interactive, single-page Power BI dashboard for tracking inventory, orders and supply chain performance across regions and product categories.**
 
->> <img width="1167" height="661" alt="image" src="https://github.com/user-attachments/assets/4d50222f-192b-443a-a315-59231efeeb61" />
+> <img width="1167" height="661" alt="image" src="https://github.com/user-attachments/assets/4d50222f-192b-443a-a315-59231efeeb61" />
 
 
 ## Dashboard contents
